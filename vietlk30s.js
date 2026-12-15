@@ -45,14 +45,14 @@ if (ua.includes("Locket")) {
             profile_banner: true
         }),
         feature_discovery_popup_config: JSON.stringify({
-            tag: "LOCKET GOLD ĐHT",
+            tag: "LOCKET GOLD ",
             tag_gradient: true,
             tag_style: "gold_gradient",
             title: "LÊN GOLD XỊN RỒI FEN 💛",
             feature_set: [
                 {
-                    title: "Liên Hệ 0901894517 muốn gì có hết ✨",
-                    body: "Locket Gold by tiendh (andanh447) 💛",
+                    title: "Locket Gold by ViezHuwg 💛",
+                    body: " Mọi vấn đề ib  ✨",
                     imageURL: "https://i.ibb.co/Vc98ms12/2a-Obo-R6m581-AU5h4g-IHMLo8f-Edi-Q4j-Uq-EIXedb-Jg.png"
                 }
             ],

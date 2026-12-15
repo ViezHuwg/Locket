@@ -14,7 +14,7 @@ if (!obj || typeof obj !== "object") {
   obj = {};
 }
 obj.Attention = "Chúc mừng bạn! Vui lòng không bán hoặc chia sẻ cho người khác!";
-var minhhiep08 = {
+var viethung07 = {
       auto_resume_date: null,
       display_name: "locket_1600_1y",
       is_sandbox: true,
@@ -26,20 +26,20 @@ var minhhiep08 = {
           "amount": 399000.0,
           "currency": "VND"
       },
-      expires_date: "9999-01-09T10:10:14Z",
+      expires_date: "2007-11-28T10:10:14Z",
       grace_period_expires_date: null,
       refunded_at: null,
       unsubscribe_detected_at: null,
-      original_purchase_date: "2005-01-09T10:10:15Z",
-      purchase_date: "2005-01-09T10:10:14Z",
+      original_purchase_date: "2007-11-28T10:10:15Z",
+      purchase_date: "2007-11-28T10:10:14Z",
       store: "app_store",
       store_transaction_id: "2000001108724193",
   },
   locketGold = {
       grace_period_expires_date: null,
-      purchase_date: "2005-01-09T10:10:14Z",
+      purchase_date: "2007-11-28T10:10:14Z",
       product_identifier: "locket_1600_1y",
-      expires_date: "9999-01-09T10:10:14Z"
+      expires_date: "2007-11-28T10:10:14Z"
   };
 obj.subscriber = obj.subscriber || {};
 obj.subscriber.subscriptions = obj.subscriber.subscriptions || {};
@@ -56,7 +56,7 @@ const subKeys = [
   "camera_filters"
 ];
 subKeys.forEach(function(k) {
-  obj.subscriber.subscriptions[k] = minhhiep08;
+  obj.subscriber.subscriptions[k] = viethung07;
 });
 
 const entKeys = [
