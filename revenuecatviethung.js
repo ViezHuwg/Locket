@@ -1,11 +1,8 @@
-// 🛡️ andanh447 Security Shield - All Rights Reserved
-// Unauthorized copying or decompilation is strictly prohibited.
-// ========= ID ========= //
+
 const mapping = {
   'Locket': ['Gold']
 };
-// =========   Phần cố định  ========= // 
-// =========  @andanh447 ========= // 
+
 var ua = (typeof $request !== "undefined" && $request && $request.headers) ? ($request.headers["User-Agent"] || $request.headers["user-agent"] || "") : "";
 var obj = {};
 try {

@@ -1,7 +1,4 @@
-// ========= ID ========= //
-// Locket: Gold + Filter Pack
-// @andanh447
-// ========= Phần cố định ========= //
+
 var ua = $request.headers["User-Agent"] || $request.headers["user-agent"],
     obj = JSON.parse($response.body);
 
@@ -52,7 +49,7 @@ var goldProduct = "locket_1600_1y";
 obj.subscriber.subscriptions[goldProduct] = makeSub(goldProduct, 399000.0, "VND");
 obj.subscriber.entitlements["Gold"] = makeEnt(goldProduct);
 
-// ========== 2. UNLOCK FILTER PACK ==========
+
 // var pack10Product = "com.locket.Locket.FilterPack_10Photos_400";
 // obj.subscriber.subscriptions[pack10Product] = makeSub(pack10Product, 0.0, "USD");
 // obj.subscriber.entitlements["effect_pack_10"] = makeEnt(pack10Product);
