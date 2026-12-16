@@ -390,7 +390,7 @@ if (ua.includes("Locket")) {
                     { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
                     { overlay_id: "caption:color_palette", source: "local", caption: { type: "color_palette" } },
                     { overlay_id: "caption:locket_count", source: "local", caption: { type: "locket_count" } }
-                    {overlay_id: "caption:quote_winter_2026",source: "remote",caption: {background: {colors: ["#F4F4F4", "#EAEAEA"]},icon: {data: "❝",type: "text"},max_lines: 3,
+                    { overlay_id: "caption:quote_winter_2026",source: "remote",caption: {background: {colors: ["#F4F4F4", "#EAEAEA"]},icon: {data: "❝",type: "text"},max_lines: 3,
                         text: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An",
                         localized_text: {
                         en: "Winter will be cold, if you want a warm scarf I'll knit it — Thien An",
