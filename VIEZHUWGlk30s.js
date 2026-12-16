@@ -417,8 +417,7 @@ if (ua.includes("Locket")) {
                         localized_text: {
                         en: "Winter will be cold, if you want a warm scarf I'll knit it — Thien An",
                         vn: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An"},
-                        contents: ["Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An","Trời trở gió rồi, nhớ mặc thêm áo ấm nhé — Thiên An","Gió mùa về rồi, cần một cái ôm cho đỡ lạnh — Thiên An"],text_color: "#1C1C1E",
-                        type: "caption_list"}}     
+                        contents: ["Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An","Trời trở gió rồi, nhớ mặc thêm áo ấm nhé — Thiên An","Gió mùa về rồi, cần một cái ôm cho đỡ lạnh — Thiên An"],text_color: "#1C1C1E", type: "caption_list"}}     
                 ]
             },
             {
