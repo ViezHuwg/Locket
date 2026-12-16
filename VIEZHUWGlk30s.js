@@ -412,10 +412,18 @@ if (ua.includes("Locket")) {
                     { overlay_id: "caption:tuat", source: "remote", caption: { background: { colors: ["#2C1A0E", "#5D4037", "#D7A86E"] }, icon: { data: "🐕", type: "emoji" }, max_lines: 1, text: "Tuất", text_color: "#FFFFFFE6", type: "static_content" } },
                     { overlay_id: "caption:snake_vibes", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🐍", type: "emoji" }, max_lines: 1, text: "Snake Vibes", localized_text: { en: "Snake Vibes", vn: "Chất rắn" }, text_color: "#FFFFFFE6", type: "static_content" } },
                     { overlay_id: "caption:du_an_ma", source: "remote", caption: { background: { colors: ["#263238", "#455A64"] }, icon: { data: "👻", type: "emoji" }, max_lines: 1, text: "dự án ma", text_color: "#FFFFFFE6", type: "static_content" } },
-                    { overlay_id: "caption:trichdan", source: "remote", caption: { background: { colors: ["#F4F4F4", "#EAEAEA"] }, icon: { data: "❝" ,type: "Trích Dẫn"},max_lines: 3,
-                        text: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An",
-                        localized_text: {en: "Winter will be cold, if you want a warm scarf I'll knit it — Thien An",vn: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An"},
-                        contents: ["Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan — Thiên An","Trời trở gió rồi, nhớ mặc thêm áo ấm nhé — Thiên An","Gió mùa về rồi, cần một cái ôm cho đỡ lạnh — Thiên An"],text_color: "#1C1C1E", type: "static_content"}}     
+                    {overlay_id: "caption:quote_winter_2026", source: "remote",caption: {background: {colors: ["#F5F5F5", "#E8E8E8"]},icon: {data: "💬",type: "emoji"
+    },
+    max_lines: 3,
+    text: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan\n— Thiên An",
+    localized_text: {
+      en: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan\n— Thiên An",
+      vn: "Mùa đông sẽ lạnh lắm, Nếu anh muốn khăn ấm thì \"tí em đan\n— Thiên An"
+    },
+    text_color: "#1A1A1A",
+    type: "static_content"
+  }
+}
                 ]
             },
             {
