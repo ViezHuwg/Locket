@@ -53,7 +53,7 @@ if (ua.includes("Locket")) {
                 {
                     title: "Locket Gold by ViezHuwg 💛",
                     body: " Mọi vấn đề ib  ✨",
-                    imageURL: "https://i.ibb.co/Vc98ms12/2a-Obo-R6m581-AU5h4g-IHMLo8f-Edi-Q4j-Uq-EIXedb-Jg.png"
+                    imageURL: "https://i.ibb.co/JFjrGJ4d/2a45c6a1-0cd8-4d98-808d-52405306bf4b.jpg"
                 }
             ],
             primary_button_title: "Xong",
