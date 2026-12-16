@@ -10,13 +10,13 @@ user-agent = Locket/1.0.0 (iPhone; iOS 26.3; Scale/3.00)
 # ~ Locket Gold - Shadowrocket / Surge / LanceX
 
 # RevenueCat Response
-revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/ViezHuwg/Locket/refs/heads/main/revenuecatviethung.js, requires-body=true, max-size=-1, timeout=60
+revenuecat = type=http-response, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts$|subscribers\/[^/]+$), script-path=https://raw.githubusercontent.com/ViezHuwg/Locket/refs/heads/main/revenuecatVIEZHUWG.js, requires-body=true, max-size=-1, timeout=60
 
 # RevenueCat Request Header
-deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/ViezHuwg/Locket/refs/heads/main/deleteheaderDHT.js, timeout=60
+deleteHeader = type=http-request, pattern=^https:\/\/api\.revenuecat\.com\/.+\/(receipts|subscribers), script-path=https://raw.githubusercontent.com/ViezHuwg/Locket/refs/heads/main/deleteheaderVIEZHUWG.js, timeout=60
 
 # Locket Firebase Remote Config
-locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/ViezHuwg/Locket//refs/heads/main/vietlk30s.js, requires-body=true, max-size=-1, timeout=60
+locket_rc = type=http-response, pattern=^https:\/\/firebaseremoteconfig\.googleapis\.com\/v1\/projects\/locket-4252a\/.+, script-path=https://raw.githubusercontent.com/ViezHuwg/Locket//refs/heads/main/VIEZHUWGlk30s.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 hostname = %APPEND%, api.revenuecat.com, firebaseremoteconfig.googleapis.com
