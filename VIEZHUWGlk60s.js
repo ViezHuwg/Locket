@@ -528,7 +528,7 @@ Object.assign(obj.entries, {
     ]),
     overlay_items: JSON.stringify([
         {
-                section: "🎨 General & by Viez_Huwg",
+            section: "🎨 General & by Viez_Huwg",
             items: [
                 loc("standard"), loc("review"), loc("music"), loc("location"), loc("weather"),
                 loc("time"), loc("streak"), loc("star_sign"), loc("poll"), loc("color_palette"),
@@ -746,4 +746,4 @@ Object.assign(obj.entries, {
     ])
 });
 
-$done({ body: JSON.stringify(obj) });
+$done({body: JSON.stringify(obj)});
