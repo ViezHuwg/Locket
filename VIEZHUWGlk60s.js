@@ -110,28 +110,28 @@ Object.assign(obj.entries, {
         profile_banner: true
     }),
     feature_discovery_popup_config: JSON.stringify({
-        tag: "LOCKET GOLD quang anh",
-        tag_gradient: true,
-        tag_style: "gold_gradient",
-        title: "Lên Gold rồi đó 🤫 😎",
-        feature_set: [
-            {
-                title: "quang anh locket gold ✨",
-                body: "quang anh locket gold 60 giây  💛",
-                imageURL: "https://i.ibb.co/ynpz9Tqn/quang-anh.png"
-            }
-        ],
-        primary_button_title: "Xong",
-        campaign: "locket_gold_welcome_v3",
-        start_at: "2020-01-01T00:00:00",
-        end_at: "2099-12-31T23:59:59",
-        use_local_time_zone: true
-    }),
+            tag: "LOCKET GOLD ",
+            tag_gradient: true,
+            tag_style: "gold_gradient",
+            title: "LÊN GOLD XỊN RỒI FEN 💛",
+            feature_set: [
+                {
+                    title: "Locket Gold by ViezHuwg 💛",
+                    body: " Mọi vấn đề ib  ✨",
+                    imageURL: "https://i.ibb.co/JFjrGJ4d/2a45c6a1-0cd8-4d98-808d-52405306bf4b.jpg"
+                }
+            ],
+            primary_button_title: "Xong",
+            campaign: "locket_gold_welcome_v3",
+            start_at: "2020-01-01T00:00:00",
+            end_at: "2099-12-31T23:59:59",
+            use_local_time_zone: true
+        }),
     android_subscribe_gold_button_enabled: "false",
     profile_badge_visible: "true",
     lunar_new_year_app_icon_enabled: "true",
-    settings_instagram_url: "https://www.instagram.com/miinhhiep/",
-    settings_tiktok_url: "https://tiktok.com/@ltocamz"
+    settings_instagram_url: "https://www.instagram.com/viez_huwg/",
+    settings_tiktok_url: "https://tiktok.com/@viezhwng"
 });
 
 // ============================================================
@@ -378,7 +378,7 @@ Object.assign(obj.entries, {
 
     widget_frame_event: JSON.stringify({
         uid: "shinchan_2026",
-        url: "https://i.ibb.co/HpH3cp18/2a-Obo-R9r-Jm-Snkzsux2vxzo2m-VOy-EVM5-TFU01-V4r2.png",
+        url: "https://i.ibb.co/1Yt1Dzzy/Shin-chan-1.png",
         use_local_time_zone: true,
         placement: "below",
         start_at: "2020-01-01T00:00:00",
@@ -414,7 +414,7 @@ Object.assign(obj.entries, {
                 corner_radius: 28.0,
                 glow_effect: true,
                 glow_color: "#1D9BF0",
-                overlay_asset: "https://locket-vip.mhiep20077.workers.dev/assets/verified_badge.png"
+                overlay_asset: "https://i.ibb.co/1Yt1Dzzy/Shin-chan-1.png"
             }
         ]
     }),
@@ -528,100 +528,141 @@ Object.assign(obj.entries, {
     ]),
     overlay_items: JSON.stringify([
         {
-                "section": "🎨 General",
+                "section": "🎨 General & by Viez_Huwg",
                 "items": [
+                    { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } },
+                    { overlay_id: "caption:review", source: "local", caption: { type: "review" } },
+                    { overlay_id: "caption:music", source: "local", caption: { type: "music" } },
+                    { overlay_id: "caption:location", source: "local", caption: { type: "location" } },
+                    { overlay_id: "caption:weather", source: "local", caption: { type: "weather" } },
+                    { overlay_id: "caption:time", source: "local", caption: { type: "time" } },
+                    { overlay_id: "caption:streak", source: "local", caption: { type: "streak" } },
+                    { overlay_id: "caption:star_sign", source: "local", caption: { type: "star_sign" } },
+                    { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
+                    { overlay_id: "caption:color_palette", source: "local", caption: { type: "color_palette" } },
+                    { overlay_id: "caption:locket_count", source: "local", caption: { type: "locket_count" } },
+                
                         {
-                                "overlay_id": "caption:standard",
-                                "source": "local",
+                                "overlay_id": "caption:toi_nho_em",
+                                "source": "remote",
                                 "caption": {
-                                        "type": "standard"
+                                        "background": {
+                                                "colors": [
+                                                        "#FFFFFF",
+                                                        "#6D9EEB"
+                                                ]
+                                        },
+                                        "max_lines": 1,
+                                        "text": "보고 싶어 🥺",
+                                        "text_color": "#000000E6",
+                                        "type": "static_content"
                                 }
                         },
                         {
-                                "overlay_id": "caption:link",
-                                "source": "local",
+                                "overlay_id": "caption:party_time",
+                                "source": "remote",
                                 "caption": {
-                                        "type": "link"
-                                },
-                                "overlay_type": "caption"
-                        },
-                        {
-                                "overlay_id": "caption:review",
-                                "source": "local",
-                                "caption": {
-                                        "type": "review"
+                                        "background": {
+                                                "colors": [
+                                                        "#5EFFF5",
+                                                        "#FCFF57"
+                                                ]
+                                        },
+                                        "icon": {
+                                                "data": "🪩",
+                                                "type": "emoji"
+                                        },
+                                        "max_lines": 1,
+                                        "text": "Party Time!",
+                                        "text_color": "#000000E6",
+                                        "type": "static_content"
                                 }
                         },
                         {
-                                "overlay_id": "caption:music",
-                                "source": "local",
+                                "overlay_id": "caption:good_morning",
+                                "source": "remote",
+                                "daily_start_hour": 5,
+                                "daily_end_hour": 10,
                                 "caption": {
-                                        "type": "music"
+                                        "background": {
+                                                "colors": [
+                                                        "#EF7402",
+                                                        "#EABF0F"
+                                                ]
+                                        },
+                                        "icon": {
+                                                "data": "☀️",
+                                                "type": "emoji"
+                                        },
+                                        "max_lines": 1,
+                                        "text": "Good morning",
+                                        "text_color": "#FFFFFFE5",
+                                        "type": "static_content"
                                 }
                         },
                         {
-                                "overlay_id": "caption:location",
-                                "source": "local",
+                                "overlay_id": "caption:goodnight",
+                                "source": "remote",
+                                "daily_start_hour": 19.5,
+                                "daily_end_hour": 24,
                                 "caption": {
-                                        "type": "location"
+                                        "background": {
+                                                "colors": [
+                                                        "#370C6F",
+                                                        "#575CD4"
+                                                ]
+                                        },
+                                        "icon": {
+                                                "data": "🌙",
+                                                "type": "emoji"
+                                        },
+                                        "max_lines": 1,
+                                        "text": "Goodnight",
+                                        "text_color": "#FFFFFFE6",
+                                        "type": "static_content"
                                 }
                         },
                         {
-                                "overlay_id": "caption:weather",
-                                "source": "local",
+                                "overlay_id": "caption:ootd",
+                                "source": "remote",
                                 "caption": {
-                                        "type": "weather"
+                                        "background": {
+                                                "colors": [
+                                                        "#FFFFFF",
+                                                        "#DBDBDB"
+                                                ]
+                                        },
+                                        "icon": {
+                                                "data": "🕶",
+                                                "type": "emoji"
+                                        },
+                                        "max_lines": 1,
+                                        "text": "OOTD",
+                                        "text_color": "#101010E6",
+                                        "type": "static_content"
                                 }
                         },
                         {
-                                "overlay_id": "caption:time",
-                                "source": "local",
+                                "overlay_id": "caption:miss_you",
+                                "source": "remote",
                                 "caption": {
-                                        "type": "time"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:streak",
-                                "source": "local",
-                                "caption": {
-                                        "type": "streak"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:star_sign",
-                                "source": "local",
-                                "caption": {
-                                        "type": "star_sign"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:poll",
-                                "source": "local",
-                                "caption": {
-                                        "type": "poll"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:color_palette",
-                                "source": "local",
-                                "caption": {
-                                        "type": "color_palette"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:live",
-                                "source": "local",
-                                "caption": {
-                                        "type": "live"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:locket_count",
-                                "source": "local",
-                                "caption": {
-                                        "type": "locket_count"
+                                        "background": {
+                                                "colors": [
+                                                        "#EC0C00",
+                                                        "#FF493F"
+                                                ]
+                                        },
+                                        "icon": {
+                                                "data": "🥰",
+                                                "type": "emoji"
+                                        },
+                                        "max_lines": 1,
+                                        "text": "Miss you",
+                                        "text_color": "#FFFFFFDB",
+                                        "type": "static_content"
                                 }
                         }
+                              
                 ]
         },
         {
@@ -1295,131 +1336,6 @@ Object.assign(obj.entries, {
                                         "max_lines": 1,
                                         "text": "2027",
                                         "text_color": "#FFFFFF",
-                                        "type": "static_content"
-                                }
-                        }
-                ]
-        },
-        {
-                "section": "🎨 Decorative by Locket",
-                "items": [
-                        {
-                                "overlay_id": "caption:toi_nho_em",
-                                "source": "remote",
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#FFFFFF",
-                                                        "#6D9EEB"
-                                                ]
-                                        },
-                                        "max_lines": 1,
-                                        "text": "보고 싶어 🥺",
-                                        "text_color": "#000000E6",
-                                        "type": "static_content"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:party_time",
-                                "source": "remote",
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#5EFFF5",
-                                                        "#FCFF57"
-                                                ]
-                                        },
-                                        "icon": {
-                                                "data": "🪩",
-                                                "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Party Time!",
-                                        "text_color": "#000000E6",
-                                        "type": "static_content"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:good_morning",
-                                "source": "remote",
-                                "daily_start_hour": 5,
-                                "daily_end_hour": 10,
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#EF7402",
-                                                        "#EABF0F"
-                                                ]
-                                        },
-                                        "icon": {
-                                                "data": "☀️",
-                                                "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Good morning",
-                                        "text_color": "#FFFFFFE5",
-                                        "type": "static_content"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:goodnight",
-                                "source": "remote",
-                                "daily_start_hour": 19.5,
-                                "daily_end_hour": 24,
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#370C6F",
-                                                        "#575CD4"
-                                                ]
-                                        },
-                                        "icon": {
-                                                "data": "🌙",
-                                                "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Goodnight",
-                                        "text_color": "#FFFFFFE6",
-                                        "type": "static_content"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:ootd",
-                                "source": "remote",
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#FFFFFF",
-                                                        "#DBDBDB"
-                                                ]
-                                        },
-                                        "icon": {
-                                                "data": "🕶",
-                                                "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "OOTD",
-                                        "text_color": "#101010E6",
-                                        "type": "static_content"
-                                }
-                        },
-                        {
-                                "overlay_id": "caption:miss_you",
-                                "source": "remote",
-                                "caption": {
-                                        "background": {
-                                                "colors": [
-                                                        "#EC0C00",
-                                                        "#FF493F"
-                                                ]
-                                        },
-                                        "icon": {
-                                                "data": "🥰",
-                                                "type": "emoji"
-                                        },
-                                        "max_lines": 1,
-                                        "text": "Miss you",
-                                        "text_color": "#FFFFFFDB",
                                         "type": "static_content"
                                 }
                         }
