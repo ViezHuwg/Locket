@@ -533,8 +533,8 @@ Object.assign(obj.entries, {
                 { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } },
                 { overlay_id: "caption:standardcolor", source: "local", caption: { background:{ 
                                                                                 colors: ["#07ffff", "#ff5757"] },   
-                                                                                 text_color: "#ffffffe6", 
-                                                                                type: "standard" } },
+                                                                                text_color: "#ffffffe6", 
+                                                                                type: "static_content" } },
 
 
                 { overlay_id: "caption:review", source: "local", caption: { type: "review" } },
