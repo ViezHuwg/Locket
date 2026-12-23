@@ -524,7 +524,9 @@ Object.assign(obj.entries, {
     overlay_dynamic_captions: JSON.stringify([
         "standard", "poll", "color_palette", "review", "music", "location",
         "weather", "time", "streak", "star_sign", "party_time", "locket_count",
-        "good_morning", "goodnight", "ootd", "miss_you", "custom", "phunu_2010", "halloween_2026"
+        "good_morning", "goodnight", "ootd", "miss_you", "custom", "phunu_2010",
+        "halloween_2026", "new_year_2027_vn", "new_year_2027_en",
+        "football_time", "sport_time"
     ]),
     overlay_items: JSON.stringify([
         {
