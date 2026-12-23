@@ -531,24 +531,31 @@ Object.assign(obj.entries, {
             section: "🎨 General & by Viez_Huwg",
             items: [
                 { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } },
-                { overlay_id: "caption:standardcolor", source: "local", caption: { background:{ 
-                                                                                colors: ["#07ffff", "#ff5757"] },   
-                                                                                text_color: "#ffffffe6", 
-                                                                                type: "static_content" } },
-
 
                 { overlay_id: "caption:review", source: "local", caption: { type: "review" } },
+
                 { overlay_id: "caption:music", source: "local", caption: { type: "music" } },
+
                 { overlay_id: "caption:location", source: "local", caption: { type: "location" } },
+
                 { overlay_id: "caption:weather", source: "local", caption: { type: "weather" } },
+
                 { overlay_id: "caption:time", source: "local", caption: { type: "time" } },
+
                 { overlay_id: "caption:streak", source: "local", caption: { type: "streak" } },
+
                 { overlay_id: "caption:star_sign", source: "local", caption: { type: "star_sign" } },
+
                 { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
+
                 { overlay_id: "caption:color_palette", source: "local", caption: { type: "color_palette" } },
+
                 { overlay_id: "caption:locket_count", source: "local", caption: { type: "locket_count" } },
+
                 { overlay_id: "caption:ootd", source: "remote", caption: { background: { colors: ["#FFFFFF", "#DBDBDB"] }, icon: { data: "🕶", type: "emoji" }, max_lines: 1, text: "OOTD", text_color: "#101010E6", type: "static_content" } },
+
                 { overlay_id: "caption:party_time", source: "remote", caption: { background: { colors: ["#5EFFF5", "#FCFF57"] }, icon: { data: "🪩", type: "emoji" }, max_lines: 1, text: "Party Time!", text_color: "#000000E6", type: "static_content" } },
+
                 { overlay_id: "caption:miss_you", source: "remote", caption: { background: { colors: ["#EC0C00", "#FF493F"] }, icon: { data: "🥰", type: "emoji" }, max_lines: 1, text: "Miss you", text_color: "#FFFFFFDB", type: "static_content" } },
 
                 { overlay_id: "caption:VIEZ_HUWG", source: "remote", caption: { background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] }, max_lines: 1, text: "💻 VIEZ_HUWG", text_color: "#183153", type: "static_content" } },
@@ -575,6 +582,9 @@ Object.assign(obj.entries, {
         {
             section: "🎨 Holiday Caption",
             items: [
+                { overlay_id: "caption:new_year_2027_vn", source: "remote", caption: { background: { colors: ["#B71C1C", "#E53935", "#FF7043", "#FFB300"] }, icon: { data: "🎆", type: "emoji" }, max_lines: 1, text: "Chúc mừng năm mới", localized_text: { en: "Chúc mừng năm mới", vn: "Chúc mừng năm mới" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:new_year_2027_en", source: "remote", caption: { background: { colors: ["#FFF176", "#FBC02D", "#F57F17", "#E65100"] }, icon: { data: "🎉", type: "emoji" }, max_lines: 1, text: "Happy New Year", localized_text: { en: "Happy New Year", vn: "Happy New Year" }, text_color: "#212121", type: "static_content" } },
+                { overlay_id: "caption:new_year_2027_vn", source: "remote", caption: { background: { colors: ["#B71C1C", "#E53935", "#FFB300"], type: "linear_gradient", angle: 45, effect: "shimmer" }, icon: { data: "🎆", type: "emoji" }, max_lines: 1, text: "Chúc mừng năm mới", localized_text: { en: "Chúc mừng năm mới", vn: "Chúc mừng năm mới" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:christmas_eve_2026", source: "remote", caption: { background: { colors: ["#2FA85F", "#176B3A"] }, icon: { data: "🕯️", type: "emoji" }, max_lines: 1, text: "Giáng sinh an lành", localized_text: { en: "Giáng sinh an lành", vn: "Giáng sinh an lành" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:christmas_day_2026", source: "remote", caption: { background: { colors: ["#E53935", "#A81818"] }, icon: { data: "🎄", type: "emoji" }, max_lines: 1, text: "Giáng sinh an lành", localized_text: { en: "Giáng sinh an lành", vn: "Giáng sinh an lành" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:new_years_eve_2026", source: "remote", caption: { background: { colors: ["#FFC64B", "#FFEDBF"] }, icon: { data: "🥂", type: "emoji" }, max_lines: 1, text: "Xin chào 2027!", localized_text: { en: "Xin chào 2027!", vn: "Xin chào 2027!" }, text_color: "#643F00", type: "static_content" } },
