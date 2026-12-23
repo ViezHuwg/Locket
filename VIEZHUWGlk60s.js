@@ -583,7 +583,7 @@ Object.assign(obj.entries, {
                 { overlay_id: "caption:graduation_day", source: "remote", caption: { background: { colors: ["#1A237E", "#283593"] }, icon: { data: "🎓", type: "emoji" }, max_lines: 1, text: "Happy Graduation Day!", localized_text: { en: "Happy Graduation Day!", vn: "Chúc mừng tốt nghiệp!" }, text_color: "#FFFFFFE6", type: "static_content" } }
             ]
         },
-         {
+        {
             section: "🎨 Happy New Year 2027 ",
             items: [
                 { overlay_id: "caption:new_year_2027_vn", source: "remote", caption: { background: { colors: ["#B71C1C", "#E53935", "#FF7043", "#FFB300"] }, icon: { data: "🎇", type: "emoji" }, max_lines: 1, text: "Chúc mừng năm mới", localized_text: { en: "Chúc mừng năm mới", vn: "Chúc mừng năm mới" }, text_color: "#FFFFFF", type: "static_content" } },
