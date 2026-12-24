@@ -201,7 +201,31 @@ var cameraRollConfig = {
 };
 
 obj.entries.camera = JSON.stringify(cameraConfig);
+
+// Bổ sung các khóa phong cách máy ảnh (nếu bản iOS có đọc config theme)
+cameraConfig.theme = "gold_pro";
+cameraConfig.camera_theme = "gold_pro";
+cameraConfig.themes_enabled = true;
+obj.entries.camera = JSON.stringify(cameraConfig);
+
+Object.assign(obj.entries, {
+    camera_theme_enabled: "true",
+    camera_themes_enabled: "true",
+    camera_theme_config: JSON.stringify({
+        enabled: true,
+        unlock_all: true,
+        default_theme: "gold_pro",
+        themes: [
+            { id: "classic_film", name: "Classic Film", lens_mode: "srgb", grain: 0.15 },
+            { id: "gold_pro", name: "Gold Pro", lens_mode: "lanczos", warm_tone: true },
+            { id: "night_街", name: "Night Street", lens_mode: "telephoto", contrast: 1.15 }
+        ]
+    })
+});
+//mới thêm vào 
+
 obj.entries.camera_roll = JSON.stringify(cameraRollConfig);
+
 
 Object.assign(obj.entries, {
     live_photos: JSON.stringify({
