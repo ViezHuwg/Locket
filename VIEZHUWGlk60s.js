@@ -201,29 +201,6 @@ var cameraRollConfig = {
 };
 
 obj.entries.camera = JSON.stringify(cameraConfig);
-
-// Bổ sung các khóa phong cách máy ảnh (nếu bản iOS có đọc config theme)
-cameraConfig.theme = "gold_pro";
-cameraConfig.camera_theme = "gold_pro";
-cameraConfig.themes_enabled = true;
-obj.entries.camera = JSON.stringify(cameraConfig);
-
-Object.assign(obj.entries, {
-    camera_theme_enabled: "true",
-    camera_themes_enabled: "true",
-    camera_theme_config: JSON.stringify({
-        enabled: true,
-        unlock_all: true,
-        default_theme: "gold_pro",
-        themes: [
-            { id: "classic_film", name: "Classic Film", lens_mode: "srgb", grain: 0.15 },
-            { id: "gold_pro", name: "Gold Pro", lens_mode: "lanczos", warm_tone: true },
-            { id: "night_街", name: "Night Street", lens_mode: "telephoto", contrast: 1.15 }
-        ]
-    })
-});
-//mới thêm vào 
-
 obj.entries.camera_roll = JSON.stringify(cameraRollConfig);
 
 
@@ -236,20 +213,28 @@ Object.assign(obj.entries, {
         widget_looping_mode: "never"
     }),
     camera_filter_config: JSON.stringify({
-    allows_custom_filters: true,
-    show_filter_button: true,
-    sheet_enabled: true,
-    open_sheet_immediately: true,
-    sheet_filters: [
-        {
-            title: { en: "Quick Switch" },
-            filter_ids: ["okay_wig", "disco_lights", "flower_crown", "toothless", "cutesy"]
-        }
-    ],
-    picker_filters: [
-        "okay_wig", "disco_lights", "flower_crown", "toothless", "cutesy"
-    ]
-}),
+        allows_custom_filters: true,
+        show_filter_button: true,
+        sheet_enabled: true,
+        open_sheet_immediately: true,
+        sheet_filters: [
+            { title: { en: "Goofy" }, filter_ids: ["okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows"] },
+            { title: { en: "Looks" }, filter_ids: ["bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns", "tatted", "mohawk", "braces", "bye_brows"] },
+            { title: { en: "Celebrate" }, filter_ids: ["slimed", "princess", "disco_lights", "cash_money", "happy_birthday"] },
+            { title: { en: "Cute" }, filter_ids: ["cutesy", "sticker_face", "flower_crown", "love_bug"] },
+            { title: { en: "Costumes" }, filter_ids: ["wedding", "cowboy_cowgirl", "giraffe", "clown"] },
+            { title: { en: "Holidays" }, filter_ids: ["easter_bunney_cutout", "easter_chick_cutout", "bearded", "leprechaun", "lucky_face", "sweet_hearts", "elf_cutout", "santa_cutout", "frosty"] }
+        ],
+        picker_filters: [
+            "okay_wig", "influencer", "looks_maxxing", "toothless", "bye_brows",
+            "bowling_ball", "blonde_bleached", "beard", "bob_cut", "buns",
+            "tatted", "mohawk", "braces", "slimed", "princess",
+            "disco_lights", "cash_money", "happy_birthday", "cutesy", "sticker_face",
+            "flower_crown", "love_bug", "wedding", "cowboy_cowgirl", "giraffe",
+            "clown", "easter_bunney_cutout", "easter_chick_cutout", "bearded", "leprechaun",
+            "lucky_face", "sweet_hearts", "elf_cutout", "santa_cutout", "frosty"
+        ]
+    }),
     camera_roll_preview_enabled: "true",
     camera_roll_video_enabled: "true",
     camera_roll_video_upload_enabled: "true",
