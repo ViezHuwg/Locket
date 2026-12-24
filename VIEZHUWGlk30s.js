@@ -382,57 +382,47 @@ if (ua.includes("Locket")) {
             section: "🎨 General & by Viez_Huwg",
             items: [
                 { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } },
-
                 { overlay_id: "caption:review", source: "local", caption: { type: "review" } },
-
                 { overlay_id: "caption:music", source: "local", caption: { type: "music" } },
-
                 { overlay_id: "caption:location", source: "local", caption: { type: "location" } },
-
                 { overlay_id: "caption:weather", source: "local", caption: { type: "weather" } },
-
                 { overlay_id: "caption:time", source: "local", caption: { type: "time" } },
-
                 { overlay_id: "caption:streak", source: "local", caption: { type: "streak" } },
-
                 { overlay_id: "caption:star_sign", source: "local", caption: { type: "star_sign" } },
-
                 { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
-
                 { overlay_id: "caption:color_palette", source: "local", caption: { type: "color_palette" } },
-
                 { overlay_id: "caption:locket_count", source: "local", caption: { type: "locket_count" } },
-
                 { overlay_id: "caption:ootd", source: "remote", caption: { background: { colors: ["#FFFFFF", "#DBDBDB"] }, icon: { data: "🕶", type: "emoji" }, max_lines: 1, text: "OOTD", text_color: "#101010E6", type: "static_content" } },
-
                 { overlay_id: "caption:party_time", source: "remote", caption: { background: { colors: ["#5EFFF5", "#FCFF57"] }, icon: { data: "🪩", type: "emoji" }, max_lines: 1, text: "Party Time!", text_color: "#000000E6", type: "static_content" } },
-
                 { overlay_id: "caption:miss_you", source: "remote", caption: { background: { colors: ["#EC0C00", "#FF493F"] }, icon: { data: "🥰", type: "emoji" }, max_lines: 1, text: "Miss you", text_color: "#FFFFFFDB", type: "static_content" } },
-
-                { overlay_id: "caption:VIEZ_HUWG", source: "remote", caption: { background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] }, max_lines: 1, text: "💻 VIEZ_HUWG", text_color: "#183153", type: "static_content" } },
-                { overlay_id: "caption:football_time", source: "remote", caption: { background: { colors: ["#1B5E20", "#43A047"] }, icon: { data: "⚽", type: "emoji" }, max_lines: 1, text: "Football Time", localized_text: { en: "Football Time", vn: "Football Time" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:du_an_ma", source: "remote", caption: { background: { colors: ["#263238", "#455A64"] }, icon: { data: "👻", type: "emoji" }, max_lines: 1, text: "dự án ma", text_color: "#FFFFFFE6", type: "static_content" } },
+                { overlay_id: "caption:snake_vibes", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🐍", type: "emoji" }, max_lines: 1, text: "Snake Vibes", localized_text: { en: "Snake Vibes", vn: "Chất rắn" }, text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:toi_nho_em", source: "remote", caption: { background: { colors: ["#FFFFFF", "#6D9EEB"] }, max_lines: 1, text: "보고 싶어 🥺", text_color: "#000000E6", type: "static_content" } },
+                { overlay_id: "caption:VIEZ_HUWG", source: "remote", caption: { background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] }, max_lines: 1, text: "💻 VIEZ_HUWG", text_color: "#183153", type: "static_content" } }
+            ]
+        },
+        {
+            section: "🎨 Daily Caption",
+            items: [
                 { overlay_id: "caption:good_morning", source: "remote", daily_start_hour: 5, daily_end_hour: 10, caption: { background: { colors: ["#EF7402", "#EABF0F"] }, icon: { data: "☀️", type: "emoji" }, max_lines: 1, text: "Good morning", text_color: "#FFFFFFE5", type: "static_content" } },
                 { overlay_id: "caption:goodnight", source: "remote", daily_start_hour: 19.5, daily_end_hour: 24, caption: { background: { colors: ["#370C6F", "#575CD4"] }, icon: { data: "🌙", type: "emoji" }, max_lines: 1, text: "Goodnight", text_color: "#FFFFFFE6", type: "static_content" } },
-                { overlay_id: "caption:feeling_cute", source: "remote", caption: { background: { colors: ["#F8BBD0", "#E91E63"] }, icon: { data: "🌷", type: "emoji" }, max_lines: 1, text: "Feeling Cute", localized_text: { en: "Feeling Cute", vn: "Cảm thấy dthw" }, text_color: "#FFFFFFE5", type: "static_content" } },
-                { overlay_id: "caption:sport_time", source: "remote", caption: { background: { colors: ["#E65100", "#FB8C00"] }, icon: { data: "🏅", type: "emoji" }, max_lines: 1, text: "Sport Time", localized_text: { en: "Sport Time", vn: "Sport Time" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:wedding_time", source: "remote", caption: { background: { colors: ["#FFE4E1", "#E73C7E"] }, icon: { data: "💍", type: "emoji" }, max_lines: 1, text: "Wedding Time!", localized_text: { en: "Wedding Time!", vn: "Đám cưới nè!" }, text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:cam_thay_hanh_phuc", source: "remote", caption: { background: { colors: ["#EC407A", "#F8BBD0"] }, icon: { data: "🇻🇳", type: "emoji" }, max_lines: 1, text: "Cảm thấy hạnh phúc", localized_text: { en: "Feeling Happy", vn: "Cảm thấy hạnh phúc" }, text_color: "#FFFFFFE6", type: "static_content" } },
+                { overlay_id: "caption:feeling_cute", source: "remote", caption: { background: { colors: ["#F8BBD0", "#E91E63"] }, icon: { data: "🌷", type: "emoji" }, max_lines: 1, text: "Feeling Cute", localized_text: { en: "Feeling Cute", vn: "Cảm thấy dthw" }, text_color: "#FFFFFFE5", type: "static_content" } },
+                { overlay_id: "caption:football_time", source: "remote", caption: { background: { colors: ["#1B5E20", "#43A047"] }, icon: { data: "⚽", type: "emoji" }, max_lines: 1, text: "Football Time" , text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:sport_time", source: "remote", caption: { background: { colors: ["#E65100", "#FB8C00"] }, icon: { data: "🏅", type: "emoji" }, max_lines: 1, text: "Sport Time", text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:wedding_time", source: "remote", caption: { background: { colors: ["#FFE4E1", "#E73C7E"] }, icon: { data: "💍", type: "emoji" }, max_lines: 1, text: "Wedding Time!", localized_text: { en: "Wedding Time!", vn: "Đám cưới nè!" }, text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:coffee_time", source: "remote", caption: { background: { colors: ["#4E342E", "#8D6E63"] }, icon: { data: "☕", type: "emoji" }, max_lines: 1, text: "Coffee Time!", localized_text: { en: "Coffee Time!", vn: "Giờ uống cà phê!" }, text_color: "#FFFFFFE6", type: "static_content" } },
-                { overlay_id: "caption:snake_vibes", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🐍", type: "emoji" }, max_lines: 1, text: "Snake Vibes", localized_text: { en: "Snake Vibes", vn: "Chất rắn" }, text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:mixue_time", source: "remote", caption: { background: { colors: ["#FFF9C4", "#F8BBD0"] }, icon: { data: "🍦", type: "emoji" }, max_lines: 1, text: "Mixue Time!", localized_text: { en: "Mixue Time!", vn: "Giờ Mixue!" }, text_color: "#000000E6", type: "static_content" } },
                 { overlay_id: "caption:locket_time", source: "remote", caption: { background: { colors: ["#ECEFF1", "#B3E5FC"] }, icon: { data: "📷", type: "emoji" }, max_lines: 1, text: "Locket Time!", text_color: "#000000E6", type: "static_content" } },
+                { overlay_id: "caption:eat_time", source: "remote", caption: { background: { colors: ["#FF5722", "#FFC107"] }, icon: { data: "🍽️", type: "emoji" }, max_lines: 1, text: "Eat time", text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:cinema_time", source: "remote", caption: { background: { colors: ["#1A237E", "#455A64"] }, icon: { data: "🎬", type: "emoji" }, max_lines: 1, text: "Cinema Time!", text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:dating_time", source: "remote", caption: { background: { colors: ["#E91E63", "#F44336"] }, icon: { data: "💕", type: "emoji" }, max_lines: 1, text: "Dating Time!", text_color: "#FFFFFFE6", type: "static_content" } },
                 { overlay_id: "caption:shopping_time", source: "remote", caption: { background: { colors: ["#B3E5FC", "#FFFFFF"] }, icon: { data: "🛍️", type: "emoji" }, max_lines: 1, text: "Shopping Time!", localized_text: { en: "Shopping Time!", vn: "Giờ mua sắm!" }, text_color: "#000000E6", type: "static_content" } },
                 { overlay_id: "caption:dinner_time", source: "remote", caption: { background: { colors: ["#FFCCBC", "#FF8A80"] }, icon: { data: "🍽️", type: "emoji" }, max_lines: 1, text: "Dinner Time!", localized_text: { en: "Dinner Time!", vn: "Giờ ăn tối!" }, text_color: "#FFFFFFE6", type: "static_content" } },
-                { overlay_id: "caption:chilling_time", source: "remote", caption: { background: { colors: ["#E1BEE7", "#F8BBD0"] }, icon: { data: "🌴", type: "emoji" }, max_lines: 1, text: "Chilling Time!", localized_text: { en: "Chilling Time!", vn: "Giờ thư giãn!" }, text_color: "#FFFFFFE6", type: "static_content" } },
-                { overlay_id: "caption:graduation_day", source: "remote", caption: { background: { colors: ["#1A237E", "#283593"] }, icon: { data: "🎓", type: "emoji" }, max_lines: 1, text: "Happy Graduation Day!", localized_text: { en: "Happy Graduation Day!", vn: "Chúc mừng tốt nghiệp!" }, text_color: "#FFFFFFE6", type: "static_content" } }
-
+                { overlay_id: "caption:chilling_time", source: "remote", caption: { background: { colors: ["#E1BEE7", "#F8BBD0"] }, icon: { data: "🌴", type: "emoji" }, max_lines: 1, text: "Chilling Time!", localized_text: { en: "Chilling Time!", vn: "Giờ thư giãn!" }, text_color: "#FFFFFFE6", type: "static_content" } }
             ]
         },
-               {
+        {
             section: "🎨 Happy New Year 2027 ",
             items: [
                 { overlay_id: "caption:new_year_2027_vn", source: "remote", caption: { background: { colors: ["#B71C1C", "#E53935", "#FF7043", "#FFB300"] }, icon: { data: "🎇", type: "emoji" }, max_lines: 1, text: "Chúc mừng năm mới", localized_text: { en: "Chúc mừng năm mới", vn: "Chúc mừng năm mới" }, text_color: "#FFFFFF", type: "static_content" } },
@@ -442,18 +432,38 @@ if (ua.includes("Locket")) {
                 { overlay_id: "caption:new_years_day_2027_alternate", source: "remote", caption: { background: { colors: ["#FF0062", "#FF783F"] }, max_lines: 1, text: "2027", text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:tet_den_roi_2027", source: "remote", caption: { background: { colors: ["#E53935", "#FB8C00"] }, icon: { data: "🧨", type: "emoji" }, max_lines: 1, text: "Tết đến rồi", localized_text: { en: "Tết đến rồi", vn: "Tết đến rồi" }, text_color: "#FFFFFF", type: "static_content" } },
                 
+                // --- 1. CHUẨN BỊ ĐÓN TẾT ---
                 { overlay_id: "caption:don_nha_don_tet_2027", source: "remote", caption: { background: { colors: ["#00897B", "#26A69A"] }, icon: { data: "🧹", type: "emoji" }, max_lines: 1, text: "Dọn nhà đón Tết", localized_text: { en: "Dọn nhà đón Tết", vn: "Dọn nhà đón Tết" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:chuc_tet_2027", source: "remote", caption: { background: { colors: ["#C62828", "#8E0000"] }, icon: { data: "🧧", type: "emoji" }, max_lines: 1, text: "Chúc Tết", localized_text: { en: "Chúc Tết", vn: "Chúc Tết" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:du_xuan_2027", source: "remote", caption: { background: { colors: ["#F48FB1", "#F06292"] }, icon: { data: "🌸", type: "emoji" }, max_lines: 1, text: "Du xuân", localized_text: { en: "Du xuân", vn: "Du xuân" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:xin_via_dau_nam_2027", source: "remote", caption: { background: { colors: ["#FFB300", "#FB8C00"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "Xin vía đầu năm", localized_text: { en: "Xin vía đầu năm", vn: "Xin vía đầu năm" }, text_color: "#212121", type: "static_content" } },
-                { overlay_id: "caption:an_tet_thoi_2027", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🍲", type: "emoji" }, max_lines: 1, text: "Ăn Tết thôi", localized_text: { en: "Ăn Tết thôi", vn: "Ăn Tết thôi" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:het_tet_roi_2027", source: "remote", caption: { background: { colors: ["#546E7A", "#37474F"] }, icon: { data: "🥲", type: "emoji" }, max_lines: 1, text: "Hết Tết rồi", localized_text: { en: "Hết Tết rồi", vn: "Hết Tết rồi" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:di_cho_tet_2027", source: "remote", caption: { background: { colors: ["#D84315", "#FF7043"] }, icon: { data: "🛍️", type: "emoji" }, max_lines: 1, text: "Đi chợ Tết", localized_text: { en: "Đi chợ Tết", vn: "Đi chợ Tết" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:que_toi_ngay_tet_2027", source: "remote", caption: { background: { colors: ["#2E7D32", "#FBC02D"] }, icon: { data: "🏡", type: "emoji" }, max_lines: 1, text: "Quê tôi ngày Tết", localized_text: { en: "Quê tôi ngày Tết", vn: "Quê tôi ngày Tết" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:quat_canh_hoa_mai_2027", source: "remote", caption: { background: { colors: ["#FB8C00", "#2E7D32"] }, icon: { data: "🍊", type: "emoji" }, max_lines: 1, text: "Quất cảnh hoa mai", localized_text: { en: "Quất cảnh hoa mai", vn: "Quất cảnh hoa mai" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:goi_banh_chung_2027", source: "remote", caption: { background: { colors: ["#388E3C", "#1B5E20"] }, icon: { data: "🍃", type: "emoji" }, max_lines: 1, text: "Gói bánh chưng", localized_text: { en: "Gói bánh chưng", vn: "Gói bánh chưng" }, text_color: "#FFFFFF", type: "static_content" } },
+
+                // --- 2. ĐÊM GIAO THỪA ---
+                { overlay_id: "caption:xem_tao_quan_2027", source: "remote", caption: { background: { colors: ["#EF6C00", "#C62828"] }, icon: { data: "📺", type: "emoji" }, max_lines: 1, text: "Xem Táo Quân", localized_text: { en: "Xem Táo Quân", vn: "Xem Táo Quân" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:dem_nguoc_giao_thua_2027", source: "remote", caption: { background: { colors: ["#311B92", "#1A237E"] }, icon: { data: "⏳", type: "emoji" }, max_lines: 1, text: "Đếm ngược giao thừa", localized_text: { en: "Đếm ngược giao thừa", vn: "Đếm ngược giao thừa" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:tet_giao_thua_2027", source: "remote", caption: { background: { colors: ["#1A237E", "#4A148C"] }, icon: { data: "🎆", type: "emoji" }, max_lines: 1, text: "Giao thừa", localized_text: { en: "Giao thừa", vn: "Giao thừa" }, text_color: "#FFD54F", type: "static_content" } },
+                { overlay_id: "caption:ban_phao_hoa_2027", source: "remote", caption: { background: { colors: ["#0D47A1", "#6A1B9A"] }, icon: { data: "🎆", type: "emoji" }, max_lines: 1, text: "Bắn pháo hoa", localized_text: { en: "Bắn pháo hoa", vn: "Bắn pháo hoa" }, text_color: "#FFFFFF", type: "static_content" } },
+
+                // --- 3. MỒNG 1, 2, 3 & LỜI CHÚC ĐẦU NĂM ---
+                { overlay_id: "caption:xong_dat_dau_nam_2027", source: "remote", caption: { background: { colors: ["#D32F2F", "#FBC02D"] }, icon: { data: "🏡", type: "emoji" }, max_lines: 1, text: "Xông đất đầu năm", localized_text: { en: "Xông đất đầu năm", vn: "Xông đất đầu năm" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:tet_mong_1_2027", source: "remote", caption: { background: { colors: ["#D32F2F", "#B71C1C"] }, icon: { data: "🧧", type: "emoji" }, max_lines: 1, text: "Mồng 1 Tết", localized_text: { en: "Mồng 1 Tết", vn: "Mồng 1 Tết" }, text_color: "#FFFFFF", type: "static_content" } },
                 { overlay_id: "caption:tet_mong_2_2027", source: "remote", caption: { background: { colors: ["#F57C00", "#E65100"] }, icon: { data: "🌼", type: "emoji" }, max_lines: 1, text: "Mồng 2 Tết", localized_text: { en: "Mồng 2 Tết", vn: "Mồng 2 Tết" }, text_color: "#FFFFFF", type: "static_content" } },
-                { overlay_id: "caption:tet_mong_3_2027", source: "remote", caption: { background: { colors: ["#FBC02D", "#F57F17"] }, icon: { data: "🌸", type: "emoji" }, max_lines: 1, text: "Mồng 3 Tết", localized_text: { en: "Mồng 3 Tết", vn: "Mồng 3 Tết" }, text_color: "#212121", type: "static_content" } }
-            
-            ]
+                { overlay_id: "caption:tet_mong_3_2027", source: "remote", caption: { background: { colors: ["#FBC02D", "#F57F17"] }, icon: { data: "🌸", type: "emoji" }, max_lines: 1, text: "Mồng 3 Tết", localized_text: { en: "Mồng 3 Tết", vn: "Mồng 3 Tết" }, text_color: "#212121", type: "static_content" } },
+                { overlay_id: "caption:chuc_tet_2027", source: "remote", caption: { background: { colors: ["#C62828", "#8E0000"] }, icon: { data: "🧧", type: "emoji" }, max_lines: 1, text: "Chúc Tết", localized_text: { en: "Chúc Tết", vn: "Chúc Tết" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:li_xi_dau_nam_2027", source: "remote", caption: { background: { colors: ["#E53935", "#8E0000"] }, icon: { data: "🧧", type: "emoji" }, max_lines: 1, text: "Lì xì đầu năm", localized_text: { en: "Lì xì đầu năm", vn: "Lì xì đầu năm" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:do_tien_li_xi_2027", source: "remote", caption: { background: { colors: ["#2E7D32", "#FBC02D"] }, icon: { data: "💵", type: "emoji" }, max_lines: 1, text: "Đọ tiền lì xì", localized_text: { en: "Đọ tiền lì xì", vn: "Đọ tiền lì xì" }, text_color: "#FFFFFF", type: "static_content" } },
+
+                // --- 4. DU XUÂN, ĐI CHÙA & GIẢI TRÍ ---
+                { overlay_id: "caption:du_xuan_2027", source: "remote", caption: { background: { colors: ["#F48FB1", "#F06292"] }, icon: { data: "🌸", type: "emoji" }, max_lines: 1, text: "Du xuân", localized_text: { en: "Du xuân", vn: "Du xuân" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:di_chua_cau_an_2027", source: "remote", caption: { background: { colors: ["#F9A825", "#8D6E63"] }, icon: { data: "🙏", type: "emoji" }, max_lines: 1, text: "Đi chùa cầu an", localized_text: { en: "Đi chùa cầu an", vn: "Đi chùa cầu an" }, text_color: "#212121", type: "static_content" } },
+                { overlay_id: "caption:xin_via_dau_nam_2027", source: "remote", caption: { background: { colors: ["#FFB300", "#FB8C00"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "Xin vía đầu năm", localized_text: { en: "Xin vía đầu năm", vn: "Xin vía đầu năm" }, text_color: "#212121", type: "static_content" } },
+                { overlay_id: "caption:an_tet_thoi_2027", source: "remote", caption: { background: { colors: ["#2E7D32", "#66BB6A"] }, icon: { data: "🍲", type: "emoji" }, max_lines: 1, text: "Ăn Tết thôi", localized_text: { en: "Ăn Tết thôi", vn: "Ăn Tết thôi" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:mut_tet_day_ban_2027", source: "remote", caption: { background: { colors: ["#EC407A", "#FFAB91"] }, icon: { data: "🍬", type: "emoji" }, max_lines: 1, text: "Mứt Tết đầy bàn", localized_text: { en: "Mứt Tết đầy bàn", vn: "Mứt Tết đầy bàn" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:can_hat_dua_2027", source: "remote", caption: { background: { colors: ["#C2185B", "#212121"] }, icon: { data: "🍉", type: "emoji" }, max_lines: 1, text: "Cắn hạt dưa", localized_text: { en: "Cắn hạt dưa", vn: "Cắn hạt dưa" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:danh_bai_giai_tri_2027", source: "remote", caption: { background: { colors: ["#1B5E20", "#263238"] }, icon: { data: "🃏", type: "emoji" }, max_lines: 1, text: "Đánh bài giải trí", localized_text: { en: "Đánh bài giải trí", vn: "Đánh bài giải trí" }, text_color: "#FFFFFF", type: "static_content" } },
+                { overlay_id: "caption:karaoke_xuyen_dem_2027", source: "remote", caption: { background: { colors: ["#7B1FA2", "#1976D2"] }, icon: { data: "🎤", type: "emoji" }, max_lines: 1, text: "Karaoke xuyên đêm", localized_text: { en: "Karaoke xuyên đêm", vn: "Karaoke xuyên đêm" }, text_color: "#FFFFFF", type: "static_content" } },
+                            ]
         },
         {
             section: "🎨 Holiday Caption",
@@ -462,7 +472,6 @@ if (ua.includes("Locket")) {
                 { overlay_id: "caption:christmas_day_2026", source: "remote", caption: { background: { colors: ["#E53935", "#A81818"] }, icon: { data: "🎄", type: "emoji" }, max_lines: 1, text: "Giáng sinh an lành", localized_text: { en: "Giáng sinh an lành", vn: "Giáng sinh an lành" }, text_color: "#FFFFFF", type: "static_content" } },
             ]
         },
-        
         {
             section: "🎨 Gen Z Life 🩻",
             items: [
